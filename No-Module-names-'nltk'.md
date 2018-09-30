@@ -23,3 +23,7 @@ def cfpl_tokenize(msg):
 	tokens = word_tokenize(msg)
 	return tokens
 </code>
+
+
+Resolution:
+   Download '<code>nltk</code>' package from: <a href="https://www.nltk.org/install.html">here</a>
