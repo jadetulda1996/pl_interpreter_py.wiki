@@ -13,3 +13,10 @@ Traceback (most recent call last):
   File "C:\Users\Tuldz\Desktop\Django Projects\Interpreter\pl_interpreter_py\WebApp\api.py", line 2, in cfpl_tokenize
     from nltk.tokenize import word_tokenize
 ModuleNotFoundError: No module named 'nltk'
+
+Additional info:
+
+def cfpl_tokenize(msg):
+	from nltk.tokenize import word_tokenize      --->>> 'nltk.tokenize' from where will be imported ?
+	tokens = word_tokenize(msg)
+	return tokens
