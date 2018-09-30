@@ -19,3 +19,7 @@ Traceback (most recent call last):
 xml.etree.ElementTree.ParseError: not well-formed (invalid token): line 1, column 0
 
 Triggered: This one occurred when using "nltk.download('punkt')" in python
+
+Resolution:
+   Manually downloaded the package(punkt) from <a href="https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/tokenizers/punkt.zip">here</a> and extracted the data to "C:/nltk_data/tokenizer/".
+  Note: folders from the said location is manually created because I can't download the package using python script.
